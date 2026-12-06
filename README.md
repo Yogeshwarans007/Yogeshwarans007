@@ -1,7 +1,6 @@
 <h1>Hey, I'm Yogesh 👋</h1>
 
 🚀 Founder & CEO of **[Luvaren](https://luvaren.net)**, an engineering-first studio building AI, web and blockchain products since 2021  
-🇮🇳 Maintainer of **[bharat-utils](https://github.com/Yogeshwaran73/bharat-utils)**: tiny, zero-dependency helpers for Indian developers (PAN, GSTIN, IFSC, UPI, ₹ lakh/crore)  
 🌱 Contributing to open source, one PR at a time  
 💬 Happy to talk startups, AI agents and shipping fast
 
@@ -35,9 +34,3 @@
 ![Docker](https://img.shields.io/badge/docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-F05032?style=flat&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-F24E1E?style=flat&logo=figma&logoColor=white)
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=Yogeshwarans007&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
